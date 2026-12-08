@@ -1,9 +1,9 @@
 {
   "keys": [
     {
-      "key": "BM-TEST-999-XIT-2028",
+      "key": "NEW-KEY-2026",
       "expires_at": 1797299400,
-      "active": false
+      "active": true
     }
   ]
 }
